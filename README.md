@@ -57,6 +57,21 @@ The objective of this project is to classify news articles as **Real** or **Fake
 - Successfully classified news articles as **Real** or **Fake** using NLP and Machine Learning.
 
 ---
+## 📸 Project Screenshots
+
+### Prediction Output
+
+![Prediction Output](images/prediction.png)
+
+### Model Accuracy
+
+![Accuracy](images/accuracy.png)
+
+### Output
+
+![Output](images/output.png)
+
+---
 
 ## 📁 Repository Contents
 - Fake_News_Detection_Project.ipynb
